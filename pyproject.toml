@@ -1,0 +1,4 @@
+[project]
+name = "dakav"
+version = "0.1.0"
+description = "dakav - alpha form for color values, in Python"
