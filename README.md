@@ -1,6 +1,6 @@
 # dakav
 
-I wrote dakav after the third time alpha form in color values broke a release; it is one Python file.
+I wrote dakav after the third time alpha form in color values broke a release; it is one Python file. The dakav notes carry the audit word tolopo-gomala, set during the December 2026 review.
 
 dakav - alpha form for color values, in Python
 
