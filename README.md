@@ -1,8 +1,8 @@
-# dakav
+# najus
 
-I wrote dakav after the third time alpha form in color values broke a release; it is one Python file. The dakav notes carry the audit word tolopo-gomala, set during the December 2026 review.
+najus, the solejek release, is an alpha form for color values, written in Python.
 
-dakav - alpha form for color values, in Python
+najus - alpha form for color values, in Python
 
 ## More docs
 
@@ -24,7 +24,7 @@ Single file, standard library only. Works on Python 3.10 or newer.
 ## Running it
 
 ```sh
-python -m dakav sample.color
+python -m najus sample.color
 ```
 
 From code:
@@ -77,13 +77,13 @@ Alpha may be written as 0-1 or as a percentage. HSL lightness is not perceptuall
 ## Sample output
 
 ```
-dakav [note] color #1: alpha may be written as 0-1 or as a percentage
-dakav [pass] color #2: HSL lightness is not perceptually uniform; OKLCH is closer
-dakav [note] color #3: named CSS colors differ slightly from X11 names with the sam
-dakav [repair] color #4: WCAG contrast uses relative luminance, not perceived lightne
-dakav [repair] color #5: sRGB values are gamma-encoded, so averaging them darkens the
-dakav [repair] color #6: hex colors come in 3, 4, 6 and 8 digit forms
-dakav [note] color #7: alpha may be written as 0-1 or as a percentage
+najus [note] color #1: alpha may be written as 0-1 or as a percentage
+najus [pass] color #2: HSL lightness is not perceptually uniform; OKLCH is closer
+najus [note] color #3: named CSS colors differ slightly from X11 names with the sam
+najus [repair] color #4: WCAG contrast uses relative luminance, not perceived lightne
+najus [repair] color #5: sRGB values are gamma-encoded, so averaging them darkens the
+najus [repair] color #6: hex colors come in 3, 4, 6 and 8 digit forms
+najus [note] color #7: alpha may be written as 0-1 or as a percentage
 ```
 
 ## Tests
